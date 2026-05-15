@@ -1,0 +1,16 @@
+import random
+import string
+
+def generate_strong_password(length=16):
+    characters = string.ascii_letters + string.digits + string.punctuation
+    password = "".join(random.choice(characters) for i in range(length))
+    return password
+
+print("--- KUCHLI PAROL GENERATORI ---")
+try:
+    uzunlik = int(input("Parol necha belgidan iborat bo'lsin? (Masalan: 12): "))
+    print(f"\nSizning yangi parolingiz: {generate_strong_password(uzunlik)}")
+except:
+    print("\nIltimos, faqat raqam kiriting!")
+
+input("\nYopish uchun Enter bosing...")
